@@ -11,8 +11,8 @@ const projects = [
     description:
       "Deployed A full-stack Travel and Tourism Management System built using Java, Spring Boot, React, HTML, CSS, and JavaScript. Features tour packages, user management, and booking workflows with complete SQL CRUD operations.",
     image: travelImg,
-    tags: ["Java", "Spring Boot", "React", "SQL", "Full Stack"],
-    link: "https://travel-and-tourism-mngt.onrender.com/api/v1/",
+    tags: ["Java", "Spring Boot", "JPA/Hibernate", "SQL", "REST APIs"],
+    link: "https://wanderlust-tour-management.onrender.com",
     github: "https://github.com/mauryaajay9158/tour-management-api",
   },
   {
