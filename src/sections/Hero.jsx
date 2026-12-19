@@ -109,7 +109,7 @@ export const Hero = () => {
               </a>
               <AnimatedBorderButton
                 href={resumePdf}
-                download="Resume_Ajay_Kushwaha_.pdf"
+                download="Resume Java developer.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
